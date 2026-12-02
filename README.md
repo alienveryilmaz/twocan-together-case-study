@@ -4,6 +4,8 @@
 
 TwoCAN Together helps people find a hiking partner, someone to go to a concert with, or a collaborator for a side project. Members pick interests from 18 activity categories, discover people nearby, and open a conversation after a mutual Connect. Temperament, character, and personality assessments give members more context about how they might get along.
 
+The Community feed gives members another way to meet around shared interests through text and photo posts, polls, and threaded replies.
+
 [Try the interactive web demo](https://www.twocan.app/#discovery) · [View the iOS beta on TestFlight](https://testflight.apple.com/join/De44gQS9)
 
 ## My contributions
